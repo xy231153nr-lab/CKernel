@@ -1,6 +1,6 @@
 # Rules
 - this document sets forth the rules of the leah standard
-# # Ruleset 1
+## Ruleset 1
 - 1.Disallow complex control flow.*[1]
 - 2.All loops must have a known upperbound.*[1] in order for a checking tool to verify
 - 3.Dissallow dynamic memory management post-initailisation.*[1]
@@ -10,4 +10,20 @@
 - 7.The use of the preprocessor must be limited to the inclusion of header files and simple macros definitions. Token pasting, variable argument lists (ellipses), and recursive macro calls are not allowed. All macros must expand into complete syntactic units. The use of conditional compilation directives must be kept to a minimum.
 - 8.The use of pointers must be restricted. Specifically, no more than one level of dereference should be used. Pointer dereference operations may not be hidden in macro definitions or inside typedef declarations. Function pointers are not permitted.
 - 9.All code must be compiled, from the first day of development, with all compiler warnings enabled at the most pedantic setting available. All code must compile without warnings. All code must also be checked daily with at least one, but preferably more than one, strong static source code analyzer and should pass all analyses with zero warnings.
+## Ruleset 2
+- 1.functions and comments must provide valid information and must be clear minimal
+- 2.function comments must follow the set structure this being:
+function:FunctionName
+parameters:list parameters use [N/A] if it has no parameters
+returns:return value
+info:(optional)
+*[2]*[3]*[4]
+- 3.Functions must be named using Pascal casing eg)
+PascalCase(foo)*[1]
+- 4.all functions must have compliant comments
 *[1]unless non-compliance with said rule can be reasonably justified.
+*[2] validity is defined in this context as able to provide clarity in understanding how a function works
+*[3] functions can be omited in the case of main() and start() or similar
+*[4]this results in the use of void for functions being strictly forbiden*[1]
+# Document info
+Document version 2
