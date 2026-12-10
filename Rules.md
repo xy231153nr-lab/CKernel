@@ -25,5 +25,9 @@ PascalCase(foo)*[1]
 *[2] validity is defined in this context as able to provide clarity in understanding how a function works
 *[3] functions can be omited in the case of main() and start() or similar
 *[4]this results in the use of void for functions being strictly forbiden*[1]
+# Extra rules
+- standard return codes are as follows:
+- -1(specail error),0(general error),1(success)
+- true is 1 .false is 0.
 # Document info
-Document version 2
+Document version 3
