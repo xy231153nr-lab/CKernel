@@ -24,11 +24,13 @@ PascalCase(foo)*[1]
 - 5.standard return functions must end with _<br/>
 *[1]unless non-compliance with said rule can be reasonably justified.<br/>
 *[2] validity is defined in this context as able to provide clarity in understanding how a function works<br/>
-*[3] functions can be omited in the case of main() and start() or similar
+*[3] functions can be omited in the case of main() and start() or similar<br/>
 *[4]this results in the use of void for functions being strictly forbiden*[1]
 # Extra rules
 - standard return codes are as follows:
 - -1(specail error),0(general error),1(success)
 - true is 1 .false is 0.
+- no interface or similar should be given more information or permissions than should be required to execute a task.
+- Ai usage policy refer to the gentoo ai policy.
 # Document info
 Document version 4
