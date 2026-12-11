@@ -21,9 +21,9 @@ info:(optional)
 - 3.Functions must be named using Pascal casing eg)
 PascalCase(foo)*[1]
 - 4.all functions must have compliant comments
-- 5.standard return functions must end with _
-*[1]unless non-compliance with said rule can be reasonably justified.
-*[2] validity is defined in this context as able to provide clarity in understanding how a function works
+- 5.standard return functions must end with _<br/>
+*[1]unless non-compliance with said rule can be reasonably justified.<br/>
+*[2] validity is defined in this context as able to provide clarity in understanding how a function works<br/>
 *[3] functions can be omited in the case of main() and start() or similar
 *[4]this results in the use of void for functions being strictly forbiden*[1]
 # Extra rules
