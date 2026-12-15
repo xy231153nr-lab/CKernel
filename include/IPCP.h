@@ -9,7 +9,7 @@ int IPCP(char FileName[16])
   //open filepath
   return 1;
 }
-int SIPCP(char FileName[16],int AllowedPIDs[128])
+int SIPCP(char FileName[16],uint64t PKey)
 {
   return 1;
 }
