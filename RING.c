@@ -1,12 +1,15 @@
 //RING.c will act as a hybrid kernel interface/T1-hypervisor for all 
 // child processes
 #include<CLean.h>
-int CreateContainer()
+#include<MemCont>
+inline int CreateContainer(char CName[16],int PID,int BSize)
 {
+    Alloc(PID);
     return 1;
 }
-int DestroyContainer()
+inline int DestroyContainer(int PID)
 {
+    Dealloc(PID);
     return 1;
 }
 int main(int argc,char**argv,char**envp)
