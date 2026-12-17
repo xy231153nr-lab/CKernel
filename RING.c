@@ -4,7 +4,7 @@
 #include<MemCont>
 inline int CreateContainer(char CName[16],int PID,int BSize)
 {
-    Alloc(PID);
+    Alloc(PID,BSize);
     return 1;
 }
 inline int DestroyContainer(int PID)
