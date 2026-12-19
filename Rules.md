@@ -12,7 +12,7 @@
 - 9.All code must be compiled, from the first day of development, with all compiler warnings enabled at the most pedantic setting available. All code must compile without warnings. All code must also be checked daily with at least one, but preferably more than one, strong static source code analyzer and should pass all analyses with zero warnings.
 ## Rule-set 2
 - 1.functions and comments must provide valid information and must be clear minimal
-- 2.function comments must follow the set structure this being:
+- 2.function comments must follow the set structure this being:<br/>
 function:FunctionName<br/>
 parameters:list parameters use [N/A] if it has no parameters<br/>
 returns:return value<br/>
