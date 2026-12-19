@@ -13,10 +13,10 @@
 ## Rule-set 2
 - 1.functions and comments must provide valid information and must be clear minimal
 - 2.function comments must follow the set structure this being:
-function:FunctionName
-parameters:list parameters use [N/A] if it has no parameters
-returns:return value
-info:(optional)
+function:FunctionName<br/>
+parameters:list parameters use [N/A] if it has no parameters<br/>
+returns:return value<br/>
+info:(optional)<br/>
 *[2]*[3]*[4]
 - 3.Functions must be named using Pascal casing eg)
 PascalCase(foo)*[1]
