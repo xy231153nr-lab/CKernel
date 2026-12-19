@@ -21,8 +21,9 @@ info:(optional)<br/>
 - 3.Functions must be named using Pascal casing eg)
 PascalCase(foo)*[1]
 - 4.all functions must have compliant comments
-- 5.standard return functions must end with _<br/>
+- 5.standard return functions must end with "_"<br/>
 - 6. All functions must use {} No exceptions
+- 7. Additionally functions should have one instruction per line<br/>
 *[1]unless non-compliance with said rule can be reasonably justified.<br/>
 *[2] validity is defined in this context as able to provide clarity in understanding how a function works<br/>
 *[3] functions can be omitted in the case of main() and start() or similar<br/>
@@ -35,4 +36,4 @@ PascalCase(foo)*[1]
 - AI usage policy refer to the Gentoo AI policy.
 - endif macro requires a comment showing which block its ending
 # Document info
-Document version 5
+Document version 6
