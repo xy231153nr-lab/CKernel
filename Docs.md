@@ -1,4 +1,4 @@
-# CKernel documentation
+# CKernel
 - ## CLean compiler
   - for all length functions ASCII charset is assumed
   - standard return codes are:
